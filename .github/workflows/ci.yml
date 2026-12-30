@@ -1,4 +1,3 @@
-```yaml
 name: SIM-PAG SD - Build Test
 
 on:
@@ -28,4 +27,3 @@ jobs:
 
       - name: Build application
         run: npm run build
-```
