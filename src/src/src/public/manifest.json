@@ -1,0 +1,19 @@
+```json
+{
+  "id": "/",
+  "name": "SIM-PAG SD - SDN Pekayon II",
+  "short_name": "SIM-PAG SD",
+  "description": "Sistem Informasi Manajemen Pembelajaran dan Administrasi Guru Sekolah Dasar.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#065f46",
+  "categories": [
+    "education",
+    "productivity"
+  ]
+}
+```
